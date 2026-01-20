@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "exported_at": "2026-01-20T00:37:01.306561",
+  "source": "arxiv-agent",
+  "collection": null,
+  "paper_count": 6,
+  "papers": [
+    {
+      "id": "arxiv:2601.11522",
+      "title": "UniX: Unifying Autoregression and Diffusion for Chest X-Ray Understanding and Generation",
+      "authors": [
+        "Ruiheng Zhang",
+        "Jingfeng Yao",
+        "Huangxuan Zhao",
+        "Hao Yan",
+        "Xiao He",
+        "Lei Chen",
+        "Zhou Wei",
+        "Yong Luo",
+        "Zengmao Wang",
+        "Lefei Zhang",
+        "Dacheng Tao",
+        "Bo Du"
+      ],
+      "abstract": "Despite recent progress, medical foundation models still struggle to unify visual understanding and generation, as these tasks have inherently conflicting goals: semantic abstraction versus pixel-level reconstruction. Existing approaches, typically based on parameter-shared autoregressive architectures, frequently lead to compromised performance in one or both tasks. To address this, we present UniX, a next-generation unified medical foundation model for chest X-ray understanding and generation. UniX decouples the two tasks into an autoregressive branch for understanding and a diffusion branch for high-fidelity generation. Crucially, a cross-modal self-attention mechanism is introduced to dynamically guide the generation process with understanding features. Coupled with a rigorous data cleaning pipeline and a multi-stage training strategy, this architecture enables synergistic collaboration between tasks while leveraging the strengths of diffusion models for superior generation. On two representative benchmarks, UniX achieves a 46.1% improvement in understanding performance (Micro-F1) and a 24.2% gain in generation quality (FD-RadDino), using only a quarter of the parameters of LLM-CXR. By achieving performance on par with task-specific models, our work establishes a scalable paradigm for synergistic medical image understanding and generation. Codes and models are available at https://github.com/ZrH42/UniX.",
+      "categories": [
+        "cs.CV"
+      ],
+      "published_date": "2026-01-16T18:59:58",
+      "pdf_url": null,
+      "citation_count": 0,
+      "tldr": null
+    },
+    {
+      "id": "arxiv:2601.11514",
+      "title": "ShapeR: Robust Conditional 3D Shape Generation from Casual Captures",
+      "authors": [
+        "Yawar Siddiqui",
+        "Duncan Frost",
+        "Samir Aroudj",
+        "Armen Avetisyan",
+        "Henry Howard-Jenkins",
+        "Daniel DeTone",
+        "Pierre Moulon",
+        "Qirui Wu",
+        "Zhengqin Li",
+        "Julian Straub",
+        "Richard Newcombe",
+        "Jakob Engel"
+      ],
+      "abstract": "Recent advances in 3D shape generation have achieved impressive results, but most existing methods rely on clean, unoccluded, and well-segmented inputs. Such conditions are rarely met in real-world scenarios. We present ShapeR, a novel approach for conditional 3D object shape generation from casually captured sequences. Given an image sequence, we leverage off-the-shelf visual-inertial SLAM, 3D detection algorithms, and vision-language models to extract, for each object, a set of sparse SLAM points, posed multi-view images, and machine-generated captions. A rectified flow transformer trained to effectively condition on these modalities then generates high-fidelity metric 3D shapes. To ensure robustness to the challenges of casually captured data, we employ a range of techniques including on-the-fly compositional augmentations, a curriculum training scheme spanning object- and scene-level datasets, and strategies to handle background clutter. Additionally, we introduce a new evaluation benchmark comprising 178 in-the-wild objects across 7 real-world scenes with geometry annotations. Experiments show that ShapeR significantly outperforms existing approaches in this challenging setting, achieving an improvement of 2.7x in Chamfer distance compared to state of the art.",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published_date": "2026-01-16T18:51:24",
+      "pdf_url": null,
+      "citation_count": 0,
+      "tldr": null
+    },
+    {
+      "id": "arxiv:2601.11509",
+      "title": "Predictive autoencoder-transformer model of Cu oxidation state from EELS and XAS spectra",
+      "authors": [
+        "Brian Lee",
+        "Linna Qiao",
+        "Samuel Gleason",
+        "Guangwen Zhou",
+        "Xiaohui Qu",
+        "Judith Yang",
+        "Jim Ciston",
+        "Deyu Lu"
+      ],
+      "abstract": "X-ray absorption spectroscopy (XAS) and electron energy-loss spectroscopy (EELS) produce detailed information about oxidation state, bonding, and coordination, making them essential for quantitative studies of redox and structure in functional materials. However, high-throughput quantitative analysis of these spectra, especially for mixed valence materials, remains challenging as diverse experimental conditions introduce noise, misalignment, broadening of the spectral features. We address this challenge by training a machine learning model consisting of an autoencoder to standardize the spectra and a transformer model to predict both Cu oxidation state and Bader charge directly from L-edge spectra. The model is trained on a large dataset of FEFF-simulated spectra and evaluates model performance on both simulated and experimental data. The results of the machine learning model exhibit highly accurate prediction across the domains of simulated and experimental XAS as well as experimental EELS. These advances enable future quantitative analysis of Cu redox processes under in situ and operando conditions.",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "published_date": "2026-01-16T18:45:22",
+      "pdf_url": null,
+      "citation_count": 0,
+      "tldr": null
+    },
+    {
+      "id": "arxiv:2601.11507",
+      "title": "Industry Influence in High-Profile Social Media Research",
+      "authors": [
+        "Joseph Bak-Coleman",
+        "Jevin West",
+        "Cailin O'Connor",
+        "Carl T. Bergstrom"
+      ],
+      "abstract": "To what extent is social media research independent from industry influence? Leveraging openly available data, we show that half of the research published in top journals has disclosable ties to industry in the form of prior funding, collaboration, or employment. However, the majority of these ties go undisclosed in the published research. These trends do not arise from broad scientific engagement with industry, but rather from a select group of scientists who maintain long-lasting relationships with industry. Undisclosed ties to industry are common not just among authors, but among reviewers and academic editors during manuscript evaluation. Further, industry-tied research garners more attention within the academy, among policymakers, on social media, and in the news. Finally, we find evidence that industry ties are associated with a topical focus away from impacts of platform-scale features. Together, these findings suggest industry influence in social media research is extensive, impactful, and often opaque. Going forward there is a need to strengthen disclosure norms and implement policies to ensure the visibility of independent research, and the integrity of industry supported research.",
+      "categories": [
+        "cs.SI"
+      ],
+      "published_date": "2026-01-16T18:43:21",
+      "pdf_url": null,
+      "citation_count": 0,
+      "tldr": null
+    },
+    {
+      "id": "arxiv:2601.11495",
+      "title": 
